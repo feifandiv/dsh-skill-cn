@@ -44,7 +44,7 @@ test('bundle registers a working "/" source', async () => {
   globalThis.window = {
     __ModuleLoader__: {
       load: ({ id, factory }) => {
-        assert.equal(id, '@feifan/dsh-skill-cn');
+        assert.equal(id, '@fanfan4589/dsh-skill-cn');
         exported = factory(() => {
           throw new Error('bundle must not require modules');
         });
