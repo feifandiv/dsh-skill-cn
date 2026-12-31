@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="技能中文搜索">
+  <rect width="64" height="64" rx="14" fill="#123a5c"/>
+  <circle cx="27" cy="27" r="14" fill="#173f63" stroke="#f4f7fb" stroke-width="4"/>
+  <rect x="21" y="23.5" width="12" height="8" rx="1.2" fill="none" stroke="#f4f7fb" stroke-width="2.4"/>
+  <path d="M27 19.5v17" stroke="#f4f7fb" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M37.5 37.5 52 52" stroke="#ffd54d" stroke-width="6" stroke-linecap="round"/>
+</svg>

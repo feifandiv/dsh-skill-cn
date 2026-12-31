@@ -1,18 +1,22 @@
 {
   "name": "@fanfan4589/dsh-skill-cn",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Search DeepSeek Harness skills by their Chinese name in the / menu (adds a second search source with Chinese labels).",
   "type": "module",
   "license": "MIT",
   "author": "feifandiv",
   "exports": {
     ".": "./index.js",
-    "./client": "./client.js"
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
   },
   "files": [
     "index.js",
     "client.js",
     "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
     "README.md",
     "LICENSE"
   ],
